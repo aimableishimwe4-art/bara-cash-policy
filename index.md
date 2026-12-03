@@ -1,6 +1,6 @@
 # Privacy Policy for Bara Cash
 
-Effective date: 27 November 2026
+Effective date: 3 December 2026
 
 Bara Cash is an independently operated personal finance app for mobile money users in Rwanda.
 
@@ -48,6 +48,10 @@ SIM and phone-state information, where permission is requested, helps distinguis
 
 Contact selection and QR-image processing take place on your device. Selecting a contact or image does not itself upload your address book or image. Information included in a shared record or deliberately exported is handled as described in this policy.
 
+When you open the QR scanner, Bara Cash asks for camera permission to scan supported codes. Camera frames and selected QR images are processed on your device and are not uploaded by the scanner. Details read from a code may be used to fill a form you choose to use.
+
+Bara Cash generates PDF reports on your device using the records included in the report you select. These reports can contain financial information. You choose whether to preview, save, open or share a report through an app you select.
+
 Local records and cached shared information may remain on a device until removed by the app, deleted by the user or the app's stored data is cleared.
 
 Keep exported reports somewhere secure. Exports may not contain everything needed to restore your app.
@@ -72,9 +76,9 @@ Signing out does not request deletion of your online account.
 
 ## 5. Payments and operator independence
 
-The current Google Play testing edition focuses on tracking, budgeting, reports and optional shared contributions. It does not initiate payments.
+In Google Play testing version 0.68.5 and later versions that include these features, Send money and Pay merchant prepare a mobile operator USSD code and open your phone’s dialer. The code can include the recipient number or merchant code and amount you enter. You choose whether to dial. Your operator handles payment prompts, approval, PIN entry and settlement. Earlier Play testing versions may not include these shortcuts. This Play testing version does not include Pay services or bill payments.
 
-Private Personal editions may offer operator payment shortcuts. Those features are separate from the current Play testing edition.
+If you enable the optional payment assistant, Bara Cash can show notifications and offer shortcuts for supported Send money and Pay merchant flows. You can turn the assistant off in the app or manage its notifications in Android settings.
 
 Bara Cash does not hold your mobile money funds, provide a mobile money account or control withdrawals. Your operator processes payments and handles payment authorisation.
 
